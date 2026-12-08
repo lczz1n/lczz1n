@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=800&color=4DFF4D&center=true&vCenter=true&width=600&height=300&multiline=true&lines=LUCAS+SYSTEM+v1.0;Inicializando+sistema...;Desenvolvedor+detectado;Hardware+modder+ativado;ESP32+e+ESP32-S3+carregados;Python+carregado;Linux+ativado;Arduino+IDE+pronta;Curiosidade+ativada;Aprendizado+cont%C3%ADnuo;STATUS:+ONLINE+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=4DFF4D&center=true&vCenter=true&width=600&height=60&lines=LUCAS+SYSTEM+v1.0;Inicializando+sistema...;Desenvolvedor+detectado;Hardware+modder+ativado;ESP32+e+ESP32-S3+carregados;Python+carregado;Linux+ativado;Arduino+IDE+pronta;Curiosidade+ativada;Aprendizado+cont%C3%ADnuo;STATUS:+ONLINE+%F0%9F%9A%80" />
 </p>
 
 <p align="center">
