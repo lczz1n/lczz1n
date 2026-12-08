@@ -1,13 +1,40 @@
-<h1 align="center">Olá, eu sou o Lucas 👋</h1>
-<h3 align="center">Hardware Modder • Sistemas Embarcados • Desenvolvedor</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:555555,100:4dff4d&height=200&section=header&text=Lucas%20Fonteles&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Hardware%20Modder%20•%20Sistemas%20Embarcados%20•%20Desenvolvedor&descAlignY=60&descSize=20" />
+</p>
+
+## 🤖 LUCAS SYSTEM
+
+```
+┌──────────────────────────┐
+│    LUCAS SYSTEM v1.0     │
+└──────────────────────────┘
+
+Inicializando sistema...
+
+████████████████████ 100%
+
+✓ Desenvolvedor detectado
+✓ Hardware modder ativado
+✓ ESP32 e ESP32-S3 carregados
+✓ Python carregado
+✓ Linux ativado
+✓ Arduino IDE pronta
+✓ Curiosidade ativada
+✓ Aprendizado contínuo
+
+STATUS: ONLINE 🚀
+```
 
 <p align="center">
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
 </p>
 
 ---
